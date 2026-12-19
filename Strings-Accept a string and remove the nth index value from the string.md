@@ -29,6 +29,7 @@ print(remove(text))
 ```
 
 ## Output
+<img width="327" height="102" alt="image" src="https://github.com/user-attachments/assets/34168801-8540-4374-82a1-78d5ff6b5157" />
 
 ## Result
 Thus, the Python program to accept a string and remove the character at the nth index was written and executed successfully.

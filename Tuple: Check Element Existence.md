@@ -9,9 +9,14 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 3. Use the `in` operator to check if the integer `8` exists within the tuple.
 4. Print the results.
 
-## 🧾 Program
-Add code here
+```
+x = ('a', 'n', 'p', 5, 8, 'z')
+
+print('n' in x)
+print(8 in x)
+```
 
 ## Output
 
 ## Result
+Thus, the Python program to check whether the element 'n' and the element 8 exist within a given tuple was written and executed successfully.

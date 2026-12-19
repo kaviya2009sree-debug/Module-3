@@ -17,6 +17,7 @@ print(8 in x)
 ```
 
 ## Output
+<img width="95" height="95" alt="image" src="https://github.com/user-attachments/assets/786d85eb-d8ee-4fb2-8b76-f3b062407495" />
 
 ## Result
 Thus, the Python program to check whether the element 'n' and the element 8 exist within a given tuple was written and executed successfully.

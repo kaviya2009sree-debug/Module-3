@@ -16,6 +16,7 @@ print("Sum of list items:", total)
 ```
 
 ## Output
+<img width="282" height="55" alt="image" src="https://github.com/user-attachments/assets/ce34c9d9-18c7-4de7-b286-dde75d0656b5" />
 
 
 ## Result

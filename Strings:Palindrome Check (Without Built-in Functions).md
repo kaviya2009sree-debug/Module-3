@@ -23,6 +23,7 @@ else:
 ```
 
 ## Output
+<img width="315" height="75" alt="image" src="https://github.com/user-attachments/assets/ba67a8a3-53c7-4cd4-bd67-cdb0b5d5730f" />
 
 ## Result
 Thus, the Python program to check whether the string "google" is a palindrome without using built-in palindrome checking functions was written and executed successfully.

@@ -27,6 +27,7 @@ for i in items:
 print(ll)
 ```
 ## Output
+<img width="215" height="53" alt="image" src="https://github.com/user-attachments/assets/6d82fb24-7476-46a5-a67b-6eb46f96b4bc" />
 
 ## Result
 Thus, the Python program to filter words that do not contain the letter 'e' using regular expressions was written and executed successfully.
